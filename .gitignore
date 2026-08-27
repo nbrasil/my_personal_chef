@@ -1,1 +1,4 @@
 .env
+.venv
+my_personal_chef.egg-info
+__pycache__
